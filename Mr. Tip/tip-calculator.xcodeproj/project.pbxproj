@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A10000000000000000000001 /* MrTipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* MrTipApp.swift */; };
 		C873FDC12AEE220500A938E5 /* Int+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C873FDC02AEE220500A938E5 /* Int+Extension.swift */; };
 		C873FDC32AEE2EAE00A938E5 /* Double+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C873FDC22AEE2EAE00A938E5 /* Double+Extension.swift */; };
 		C87B5A0A2D82CF3E00567BA1 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C87B5A092D82CF3E00567BA1 /* Colors.xcassets */; };
@@ -65,6 +66,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A10000000000000000000002 /* MrTipApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MrTipApp.swift; sourceTree = "<group>"; };
 		C873FDC02AEE220500A938E5 /* Int+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Int+Extension.swift"; sourceTree = "<group>"; };
 		C873FDC22AEE2EAE00A938E5 /* Double+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Double+Extension.swift"; sourceTree = "<group>"; };
 		C87B5A092D82CF3E00567BA1 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
@@ -177,6 +179,7 @@
 				C87B5A082D82CF0000567BA1 /* Resources */,
 				C88DB49B2AEB8B6900998B5B /* AppDelegate.swift */,
 				C88DB49D2AEB8B6900998B5B /* SceneDelegate.swift */,
+				A10000000000000000000002 /* MrTipApp.swift */,
 				C88DB49F2AEB8B6900998B5B /* CalculatorVC.swift */,
 				C88DB4A62AEB8B6B00998B5B /* LaunchScreen.storyboard */,
 				C88DB4A92AEB8B6B00998B5B /* Info.plist */,
@@ -453,6 +456,7 @@
 				C88DB49C2AEB8B6900998B5B /* AppDelegate.swift in Sources */,
 				C88DB4E82AEBA06300998B5B /* ThemeFont.swift in Sources */,
 				C88DB49E2AEB8B6900998B5B /* SceneDelegate.swift in Sources */,
+				A10000000000000000000001 /* MrTipApp.swift in Sources */,
 				C873FDC32AEE2EAE00A938E5 /* Double+Extension.swift in Sources */,
 				C88DB4F42AECD76E00998B5B /* HeaderView.swift in Sources */,
 				C88DB4EE2AEBA6F300998B5B /* LabelFactory.swift in Sources */,
@@ -638,7 +642,7 @@
 				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDarkContent;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -671,7 +675,7 @@
 				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDarkContent;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
