@@ -14,12 +14,12 @@
 		B10000000000000000000005 /* TipStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000005 /* TipStore.swift */; };
 		B10000000000000000000006 /* AudioPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000006 /* AudioPlayerService.swift */; };
 		B10000000000000000000007 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000007 /* Palette.swift */; };
-		B10000000000000000000008 /* PremiumCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000008 /* PremiumCalculatorView.swift */; };
-		B10000000000000000000009 /* PremiumSplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000009 /* PremiumSplitView.swift */; };
-		B1000000000000000000000A /* PremiumItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000A /* PremiumItem.swift */; };
-		B1000000000000000000000B /* PremiumHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000B /* PremiumHistoryView.swift */; };
+		B10000000000000000000008 /* CalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000008 /* CalculatorView.swift */; };
+		B10000000000000000000009 /* SplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000009 /* SplitView.swift */; };
+		B1000000000000000000000A /* SplitItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000A /* SplitItem.swift */; };
+		B1000000000000000000000B /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000B /* ActivityView.swift */; };
 		B1000000000000000000000C /* FavoritePeopleEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000C /* FavoritePeopleEditor.swift */; };
-		B1000000000000000000000D /* PremiumSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000D /* PremiumSettingsView.swift */; };
+		B1000000000000000000000D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000D /* SettingsView.swift */; };
 		B1000000000000000000000E /* CurrencyPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000E /* CurrencyPicker.swift */; };
 		B10000000000000000000020 /* tip_calculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000020 /* tip_calculatorTests.swift */; };
 		B10000000000000000000021 /* tip_calculatorUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000021 /* tip_calculatorUITests.swift */; };
@@ -52,12 +52,12 @@
 		F10000000000000000000005 /* TipStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipStore.swift; sourceTree = "<group>"; };
 		F10000000000000000000006 /* AudioPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerService.swift; sourceTree = "<group>"; };
 		F10000000000000000000007 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
-		F10000000000000000000008 /* PremiumCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumCalculatorView.swift; sourceTree = "<group>"; };
-		F10000000000000000000009 /* PremiumSplitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumSplitView.swift; sourceTree = "<group>"; };
-		F1000000000000000000000A /* PremiumItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumItem.swift; sourceTree = "<group>"; };
-		F1000000000000000000000B /* PremiumHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumHistoryView.swift; sourceTree = "<group>"; };
+		F10000000000000000000008 /* CalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
+		F10000000000000000000009 /* SplitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitView.swift; sourceTree = "<group>"; };
+		F1000000000000000000000A /* SplitItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitItem.swift; sourceTree = "<group>"; };
+		F1000000000000000000000B /* ActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityView.swift; sourceTree = "<group>"; };
 		F1000000000000000000000C /* FavoritePeopleEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritePeopleEditor.swift; sourceTree = "<group>"; };
-		F1000000000000000000000D /* PremiumSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumSettingsView.swift; sourceTree = "<group>"; };
+		F1000000000000000000000D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		F1000000000000000000000E /* CurrencyPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyPicker.swift; sourceTree = "<group>"; };
 		F10000000000000000000020 /* tip_calculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tip_calculatorTests.swift; sourceTree = "<group>"; };
 		F10000000000000000000021 /* tip_calculatorUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tip_calculatorUITests.swift; sourceTree = "<group>"; };
@@ -168,7 +168,7 @@
 		A10000000000000000000009 /* Calculator */ = {
 			isa = PBXGroup;
 			children = (
-				F10000000000000000000008 /* PremiumCalculatorView.swift */,
+				F10000000000000000000008 /* CalculatorView.swift */,
 			);
 			path = Calculator;
 			sourceTree = "<group>";
@@ -176,8 +176,8 @@
 		A1000000000000000000000A /* Split */ = {
 			isa = PBXGroup;
 			children = (
-				F10000000000000000000009 /* PremiumSplitView.swift */,
-				F1000000000000000000000A /* PremiumItem.swift */,
+				F10000000000000000000009 /* SplitView.swift */,
+				F1000000000000000000000A /* SplitItem.swift */,
 			);
 			path = Split;
 			sourceTree = "<group>";
@@ -185,7 +185,7 @@
 		A1000000000000000000000B /* Activity */ = {
 			isa = PBXGroup;
 			children = (
-				F1000000000000000000000B /* PremiumHistoryView.swift */,
+				F1000000000000000000000B /* ActivityView.swift */,
 			);
 			path = Activity;
 			sourceTree = "<group>";
@@ -194,7 +194,7 @@
 			isa = PBXGroup;
 			children = (
 				F1000000000000000000000C /* FavoritePeopleEditor.swift */,
-				F1000000000000000000000D /* PremiumSettingsView.swift */,
+				F1000000000000000000000D /* SettingsView.swift */,
 				F1000000000000000000000E /* CurrencyPicker.swift */,
 			);
 			path = Settings;
@@ -403,12 +403,12 @@
 				B10000000000000000000005 /* TipStore.swift in Sources */,
 				B10000000000000000000006 /* AudioPlayerService.swift in Sources */,
 				B10000000000000000000007 /* Palette.swift in Sources */,
-				B10000000000000000000008 /* PremiumCalculatorView.swift in Sources */,
-				B10000000000000000000009 /* PremiumSplitView.swift in Sources */,
-				B1000000000000000000000A /* PremiumItem.swift in Sources */,
-				B1000000000000000000000B /* PremiumHistoryView.swift in Sources */,
+				B10000000000000000000008 /* CalculatorView.swift in Sources */,
+				B10000000000000000000009 /* SplitView.swift in Sources */,
+				B1000000000000000000000A /* SplitItem.swift in Sources */,
+				B1000000000000000000000B /* ActivityView.swift in Sources */,
 				B1000000000000000000000C /* FavoritePeopleEditor.swift in Sources */,
-				B1000000000000000000000D /* PremiumSettingsView.swift in Sources */,
+				B1000000000000000000000D /* SettingsView.swift in Sources */,
 				B1000000000000000000000E /* CurrencyPicker.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -470,6 +470,7 @@
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -500,6 +501,7 @@
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -577,6 +579,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
@@ -587,6 +590,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Release;

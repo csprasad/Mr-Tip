@@ -16,8 +16,10 @@ Whether you're calculating a tip for a meal or dividing an itemized bill between
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/tip.png" width="230" alt="Tip calculator" />
-  <img src="screenshots/split.png" width="230" alt="Bill splitting" />
+  <img src=".github/screenshots/tip.png" width="210" alt="Tip calculator" />
+  <img src=".github/screenshots/split.png" width="210" alt="Bill splitting" />
+  <img src=".github/screenshots/activity.png" width="210" alt="Tip calculator" />
+  <img src=".github/screenshots/more.png" width="210" alt="Bill splitting" />
 </p>
 
 ## Features

@@ -78,7 +78,10 @@ struct ActivityView: View {
                             }
                             }
                             .padding(.vertical, 7)
-                            .listRowBackground(Palette.card)
+                            .listRowBackground(
+                                RoundedRectangle(cornerRadius: 14)
+                                    .fill(Palette.card)
+                            )
                             .swipeActions {
                                 Button(role: .destructive) {
                                     billPendingDeletion = entry
@@ -94,6 +97,7 @@ struct ActivityView: View {
                         }
                     }
                     .listStyle(.plain)
+                    .contentMargins(.horizontal, 16, for: .scrollContent)
                     .scrollContentBackground(.hidden)
                     .scrollDismissesKeyboard(.interactively)
                 }
