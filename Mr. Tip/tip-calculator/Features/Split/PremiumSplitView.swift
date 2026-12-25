@@ -1,13 +1,13 @@
 import SwiftUI
 
-struct PremiumSplitView: View {
+struct SplitView: View {
     @ObservedObject var store: TipStore
     @State private var people: [String] = []
     @State private var newPerson = ""
     @State private var itemTitle = ""
     @State private var itemPrice = ""
     @State private var itemQuantity = 1
-    @State private var items: [PremiumItem] = []
+    @State private var items: [SplitItem] = []
     @State private var tip = 18
     @State private var tipMode = "percentage"
     @State private var fixedTip = ""
@@ -137,7 +137,7 @@ struct PremiumSplitView: View {
                             .padding(.horizontal, 13).padding(.vertical, 10)
                             .background(Palette.accent, in: Capsule())
                     }
-                    .buttonStyle(PremiumButtonStyle())
+                    .buttonStyle(PressButtonStyle())
                     .disabled(newPerson.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
                 }
                 let matches = store.favoritePeople.filter {
@@ -273,7 +273,7 @@ struct PremiumSplitView: View {
                     let price = Decimal.fromUserInput(itemPrice) ?? 0
                     let name = itemTitle.trimmingCharacters(in: .whitespacesAndNewlines)
                     if price > 0 && !name.isEmpty && !people.isEmpty {
-                        items.append(PremiumItem(name: name, unitPrice: price.roundedMoney, quantity: min(99, max(1, itemQuantity)), people: Set(people)))
+                        items.append(SplitItem(name: name, unitPrice: price.roundedMoney, quantity: min(99, max(1, itemQuantity)), people: Set(people)))
                         itemTitle = ""; itemPrice = ""; itemQuantity = 1
                         store.tap()
                     }
@@ -473,8 +473,8 @@ struct PremiumSplitView: View {
         splitResult.personAmounts[name] ?? 0
     }
     private var shareText: String {
-        (["MR. TIP — LET'S SETTLE UP", "", "Order total: \(money(grandTotal, store.currency))", "Items:"] +
-         items.map { "• \($0.name) — \($0.quantity) × \(money($0.unitPrice, store.currency)) = \(money($0.amount, store.currency))" } +
+        (["MR. TIP - LET'S SETTLE UP", "", "Order total: \(money(grandTotal, store.currency))", "Items:"] +
+         items.map { "• \($0.name) - \($0.quantity) × \(money($0.unitPrice, store.currency)) = \(money($0.amount, store.currency))" } +
          ["", "Each person's share:"] + people.map { "\($0): \(money(personAmount($0), store.currency))" } +
          ["", "Includes tax, discount and \(tipMode == "fixed" ? money(tipAmount, store.currency) + " fixed tip" : "\(tip)% tip").", "Made with Mr. Tip"]).joined(separator: "\n")
     }
@@ -493,7 +493,7 @@ struct SplitCalculationResult {
 
 enum SplitMath {
     static func calculate(
-        items: [PremiumItem],
+        items: [SplitItem],
         people: [String],
         discount: Decimal,
         taxPercent: Decimal,

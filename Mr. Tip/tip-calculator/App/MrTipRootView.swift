@@ -8,13 +8,13 @@ struct MrTipRootView: View {
 
     var body: some View {
         TabView(selection: $tab) {
-            PremiumCalculatorView(store: store)
+            CalculatorView(store: store)
                 .tabItem { Label("Tip", systemImage: "plus.forwardslash.minus") }.tag(0)
-            PremiumSplitView(store: store)
+            SplitView(store: store)
                 .tabItem { Label("Split", systemImage: "person.2") }.tag(1)
-            PremiumHistoryView(store: store)
+            ActivityView(store: store)
                 .tabItem { Label("Activity", systemImage: "clock") }.tag(2)
-            PremiumSettingsView(store: store)
+            SettingsView(store: store)
                 .tabItem { Label("More", systemImage: "ellipsis") }.tag(3)
         }
         .tint(Palette.accent)

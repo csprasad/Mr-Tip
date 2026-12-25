@@ -11,7 +11,7 @@ final class TipStore: ObservableObject {
     @Published var haptics = true
     @Published var sounds = true
     @Published var userName = ""
-    @Published var favoritePeople: [String] = []
+    @Published private(set) var favoritePeople: [String] = []
     @Published private(set) var hapticFeedbackTrigger = 0
 
     private let audioPlayer: AudioPlayerService = DefaultAudioPlayer()
@@ -26,6 +26,8 @@ final class TipStore: ObservableObject {
         userName = UserDefaults.standard.string(forKey: "mrtip.premium.userName") ?? ""
         let savedFavorites = UserDefaults.standard.stringArray(forKey: "mrtip.premium.favoritePeople") ?? []
         favoritePeople = Self.uniqueFavoriteNames(savedFavorites, excluding: displayName)
+        // Normalize legacy data once so the persisted list and in-memory list agree.
+        UserDefaults.standard.set(favoritePeople, forKey: "mrtip.premium.favoritePeople")
     }
     func save(_ entry: TipEntry) {
         history.insert(entry, at: 0)
@@ -58,22 +60,45 @@ final class TipStore: ObservableObject {
         [displayName]
     }
 
-    @discardableResult
-    func addFavorite(_ rawName: String) -> Bool {
-        let name = rawName.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !name.isEmpty,
-              name.caseInsensitiveCompare(displayName) != .orderedSame,
-              !favoritePeople.contains(where: { $0.caseInsensitiveCompare(name) == .orderedSame }),
-              favoritePeople.count < 12 else { return false }
+    enum FavoriteAddResult {
+        case added
+        case invalid
+        case duplicate
+        case limitReached
+    }
 
-        favoritePeople = Self.uniqueFavoriteNames(favoritePeople + [name], excluding: displayName)
-        persist()
-        return true
+    @discardableResult
+    func addFavorite(_ rawName: String) -> FavoriteAddResult {
+        let name = rawName.trimmingCharacters(in: .whitespacesAndNewlines)
+
+        guard !name.isEmpty,
+              name.caseInsensitiveCompare(displayName) != .orderedSame else {
+            return .invalid
+        }
+
+        guard !favoritePeople.contains(where: {
+            $0.caseInsensitiveCompare(name) == .orderedSame
+        }) else {
+            return .duplicate
+        }
+
+        guard favoritePeople.count < 8 else {
+            return .limitReached
+        }
+
+        // Always append to a copy of the existing collection. Never replace
+        // the saved list with a single new value.
+        var updatedFavorites = favoritePeople
+        updatedFavorites.append(name)
+
+        favoritePeople = Self.uniqueFavoriteNames(updatedFavorites, excluding: displayName)
+        UserDefaults.standard.set(favoritePeople, forKey: "mrtip.premium.favoritePeople")
+        return .added
     }
 
     func removeFavorite(_ name: String) {
         favoritePeople.removeAll { $0.caseInsensitiveCompare(name) == .orderedSame }
-        persist()
+        UserDefaults.standard.set(favoritePeople, forKey: "mrtip.premium.favoritePeople")
     }
 
     private static func uniqueFavoriteNames(_ names: [String], excluding displayName: String) -> [String] {
@@ -83,7 +108,7 @@ final class TipStore: ObservableObject {
             guard !name.isEmpty,
                   name.caseInsensitiveCompare(displayName) != .orderedSame,
                   !result.contains(where: { $0.caseInsensitiveCompare(name) == .orderedSame }),
-                  result.count < 12 else { continue }
+                  result.count < 8 else { continue }
             result.append(name)
         }
         return result

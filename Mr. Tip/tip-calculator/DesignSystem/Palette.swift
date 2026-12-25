@@ -25,7 +25,7 @@ struct Rule: View {
     var body: some View { Rectangle().fill(Palette.line).frame(height: 1) }
 }
 
-struct PremiumButtonStyle: ButtonStyle {
+struct PressButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .scaleEffect(configuration.isPressed ? 0.97 : 1)
