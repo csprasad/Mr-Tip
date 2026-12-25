@@ -7,380 +7,345 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A10000000000000000000001 /* MrTipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* MrTipApp.swift */; };
-		C873FDC12AEE220500A938E5 /* Int+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C873FDC02AEE220500A938E5 /* Int+Extension.swift */; };
-		C873FDC32AEE2EAE00A938E5 /* Double+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C873FDC22AEE2EAE00A938E5 /* Double+Extension.swift */; };
-		C87B5A0A2D82CF3E00567BA1 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C87B5A092D82CF3E00567BA1 /* Colors.xcassets */; };
-		C88DB49C2AEB8B6900998B5B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB49B2AEB8B6900998B5B /* AppDelegate.swift */; };
-		C88DB49E2AEB8B6900998B5B /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB49D2AEB8B6900998B5B /* SceneDelegate.swift */; };
-		C88DB4A02AEB8B6900998B5B /* CalculatorVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB49F2AEB8B6900998B5B /* CalculatorVC.swift */; };
-		C88DB4A52AEB8B6B00998B5B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C88DB4A42AEB8B6B00998B5B /* Assets.xcassets */; };
-		C88DB4A82AEB8B6B00998B5B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C88DB4A62AEB8B6B00998B5B /* LaunchScreen.storyboard */; };
-		C88DB4B32AEB8B6B00998B5B /* tip_calculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4B22AEB8B6B00998B5B /* tip_calculatorTests.swift */; };
-		C88DB4BD2AEB8B6B00998B5B /* tip_calculatorUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4BC2AEB8B6B00998B5B /* tip_calculatorUITests.swift */; };
-		C88DB4CD2AEB8BE300998B5B /* CombineCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = C88DB4CC2AEB8BE300998B5B /* CombineCocoa */; };
-		C88DB4D02AEB8C2A00998B5B /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = C88DB4CF2AEB8C2A00998B5B /* SnapKit */; };
-		C88DB4D32AEB8C6900998B5B /* CombineCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = C88DB4D22AEB8C6900998B5B /* CombineCocoa */; };
-		C88DB4D62AEB8C9F00998B5B /* SnapshotTesting in Frameworks */ = {isa = PBXBuildFile; productRef = C88DB4D52AEB8C9F00998B5B /* SnapshotTesting */; };
-		C88DB4D82AEB8D0E00998B5B /* CombineCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = C88DB4D72AEB8D0E00998B5B /* CombineCocoa */; };
-		C88DB4DB2AEB91A400998B5B /* LogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4DA2AEB91A400998B5B /* LogoView.swift */; };
-		C88DB4DD2AEB92C500998B5B /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4DC2AEB92C500998B5B /* ResultView.swift */; };
-		C88DB4DF2AEB92DF00998B5B /* BillInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4DE2AEB92DF00998B5B /* BillInputView.swift */; };
-		C88DB4E12AEB92F000998B5B /* TipInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4E02AEB92F000998B5B /* TipInputView.swift */; };
-		C88DB4E32AEB930100998B5B /* SplitInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4E22AEB930100998B5B /* SplitInputView.swift */; };
-		C88DB4E62AEBA05500998B5B /* ThemeColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4E52AEBA05500998B5B /* ThemeColor.swift */; };
-		C88DB4E82AEBA06300998B5B /* ThemeFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4E72AEBA06300998B5B /* ThemeFont.swift */; };
-		C88DB4EB2AEBA08900998B5B /* UIColor+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4EA2AEBA08900998B5B /* UIColor+Extension.swift */; };
-		C88DB4EE2AEBA6F300998B5B /* LabelFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4ED2AEBA6F300998B5B /* LabelFactory.swift */; };
-		C88DB4F02AECC7EB00998B5B /* UIVIew+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4EF2AECC7EB00998B5B /* UIVIew+Extension.swift */; };
-		C88DB4F22AECCB6200998B5B /* AmountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4F12AECCB6200998B5B /* AmountView.swift */; };
-		C88DB4F42AECD76E00998B5B /* HeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4F32AECD76E00998B5B /* HeaderView.swift */; };
-		C88DB4F72AECEDCD00998B5B /* Tip.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88DB4F62AECEDCD00998B5B /* Tip.swift */; };
-		C8BC577F2AEDE75600301CA5 /* CalculatorVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BC577E2AEDE75600301CA5 /* CalculatorVM.swift */; };
-		C8BC57812AEDE86100301CA5 /* Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BC57802AEDE86100301CA5 /* Result.swift */; };
-		C8BC57832AEDEC1A00301CA5 /* String+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BC57822AEDEC1A00301CA5 /* String+Extension.swift */; };
-		C8BC57852AEDF50100301CA5 /* UIResponder+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BC57842AEDF50100301CA5 /* UIResponder+Extension.swift */; };
-		C8BE629D2AEF84AD00E71E1C /* click.m4a in Resources */ = {isa = PBXBuildFile; fileRef = C8BE629C2AEF84AD00E71E1C /* click.m4a */; };
-		C8BE62A02AEF84D700E71E1C /* audioPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BE629F2AEF84D700E71E1C /* audioPlayerService.swift */; };
-		C8BE62A22AEF9E5C00E71E1C /* tip_calculatorSnapshotTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BE62A12AEF9E5C00E71E1C /* tip_calculatorSnapshotTest.swift */; };
-		C8BE62A42AEFAF4900E71E1C /* ScreenIdentifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BE62A32AEFAF4900E71E1C /* ScreenIdentifier.swift */; };
-		C8BE62A52AEFAF4900E71E1C /* ScreenIdentifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BE62A32AEFAF4900E71E1C /* ScreenIdentifier.swift */; };
-		C8BE62A72AEFB16400E71E1C /* CalculatorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BE62A62AEFB16400E71E1C /* CalculatorScreen.swift */; };
+		B10000000000000000000001 /* MrTipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* MrTipApp.swift */; };
+		B10000000000000000000002 /* MrTipRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000002 /* MrTipRootView.swift */; };
+		B10000000000000000000003 /* TipEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000003 /* TipEntry.swift */; };
+		B10000000000000000000004 /* TipMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000004 /* TipMath.swift */; };
+		B10000000000000000000005 /* TipStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000005 /* TipStore.swift */; };
+		B10000000000000000000006 /* AudioPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000006 /* AudioPlayerService.swift */; };
+		B10000000000000000000007 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000007 /* Palette.swift */; };
+		B10000000000000000000008 /* CalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000008 /* CalculatorView.swift */; };
+		B10000000000000000000009 /* SplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000009 /* SplitView.swift */; };
+		B1000000000000000000000A /* SplitItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000A /* SplitItem.swift */; };
+		B1000000000000000000000B /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000B /* ActivityView.swift */; };
+		B1000000000000000000000C /* FavoritePeopleEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000C /* FavoritePeopleEditor.swift */; };
+		B1000000000000000000000D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000D /* SettingsView.swift */; };
+		B1000000000000000000000E /* CurrencyPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000000E /* CurrencyPicker.swift */; };
+		B10000000000000000000020 /* tip_calculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000020 /* tip_calculatorTests.swift */; };
+		B10000000000000000000021 /* tip_calculatorUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000021 /* tip_calculatorUITests.swift */; };
+		B10000000000000000000022 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000022 /* Assets.xcassets */; };
+		B10000000000000000000024 /* muted-tap.wav in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000024 /* muted-tap.wav */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		C88DB4AF2AEB8B6B00998B5B /* PBXContainerItemProxy */ = {
+		A20000000000000000000001 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = C88DB4902AEB8B6800998B5B /* Project object */;
+			containerPortal = A30000000000000000000001 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = C88DB4972AEB8B6800998B5B;
+			remoteGlobalIDString = A40000000000000000000001;
 			remoteInfo = "tip-calculator";
 		};
-		C88DB4B92AEB8B6B00998B5B /* PBXContainerItemProxy */ = {
+		A20000000000000000000002 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = C88DB4902AEB8B6800998B5B /* Project object */;
+			containerPortal = A30000000000000000000001 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = C88DB4972AEB8B6800998B5B;
+			remoteGlobalIDString = A40000000000000000000001;
 			remoteInfo = "tip-calculator";
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		A10000000000000000000002 /* MrTipApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MrTipApp.swift; sourceTree = "<group>"; };
-		C873FDC02AEE220500A938E5 /* Int+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Int+Extension.swift"; sourceTree = "<group>"; };
-		C873FDC22AEE2EAE00A938E5 /* Double+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Double+Extension.swift"; sourceTree = "<group>"; };
-		C87B5A092D82CF3E00567BA1 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
-		C88DB4982AEB8B6900998B5B /* tip-calculator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "tip-calculator.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C88DB49B2AEB8B6900998B5B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		C88DB49D2AEB8B6900998B5B /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		C88DB49F2AEB8B6900998B5B /* CalculatorVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorVC.swift; sourceTree = "<group>"; };
-		C88DB4A42AEB8B6B00998B5B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		C88DB4A72AEB8B6B00998B5B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		C88DB4A92AEB8B6B00998B5B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		C88DB4AE2AEB8B6B00998B5B /* tip-calculatorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "tip-calculatorTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C88DB4B22AEB8B6B00998B5B /* tip_calculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tip_calculatorTests.swift; sourceTree = "<group>"; };
-		C88DB4B82AEB8B6B00998B5B /* tip-calculatorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "tip-calculatorUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C88DB4BC2AEB8B6B00998B5B /* tip_calculatorUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tip_calculatorUITests.swift; sourceTree = "<group>"; };
-		C88DB4DA2AEB91A400998B5B /* LogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogoView.swift; sourceTree = "<group>"; };
-		C88DB4DC2AEB92C500998B5B /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
-		C88DB4DE2AEB92DF00998B5B /* BillInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillInputView.swift; sourceTree = "<group>"; };
-		C88DB4E02AEB92F000998B5B /* TipInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipInputView.swift; sourceTree = "<group>"; };
-		C88DB4E22AEB930100998B5B /* SplitInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitInputView.swift; sourceTree = "<group>"; };
-		C88DB4E52AEBA05500998B5B /* ThemeColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeColor.swift; sourceTree = "<group>"; };
-		C88DB4E72AEBA06300998B5B /* ThemeFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeFont.swift; sourceTree = "<group>"; };
-		C88DB4EA2AEBA08900998B5B /* UIColor+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Extension.swift"; sourceTree = "<group>"; };
-		C88DB4ED2AEBA6F300998B5B /* LabelFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabelFactory.swift; sourceTree = "<group>"; };
-		C88DB4EF2AECC7EB00998B5B /* UIVIew+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIVIew+Extension.swift"; sourceTree = "<group>"; };
-		C88DB4F12AECCB6200998B5B /* AmountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmountView.swift; sourceTree = "<group>"; };
-		C88DB4F32AECD76E00998B5B /* HeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeaderView.swift; sourceTree = "<group>"; };
-		C88DB4F62AECEDCD00998B5B /* Tip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tip.swift; sourceTree = "<group>"; };
-		C8BC577E2AEDE75600301CA5 /* CalculatorVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorVM.swift; sourceTree = "<group>"; };
-		C8BC57802AEDE86100301CA5 /* Result.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Result.swift; sourceTree = "<group>"; };
-		C8BC57822AEDEC1A00301CA5 /* String+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Extension.swift"; sourceTree = "<group>"; };
-		C8BC57842AEDF50100301CA5 /* UIResponder+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIResponder+Extension.swift"; sourceTree = "<group>"; };
-		C8BE629C2AEF84AD00E71E1C /* click.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = click.m4a; sourceTree = "<group>"; };
-		C8BE629F2AEF84D700E71E1C /* audioPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = audioPlayerService.swift; sourceTree = "<group>"; };
-		C8BE62A12AEF9E5C00E71E1C /* tip_calculatorSnapshotTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tip_calculatorSnapshotTest.swift; sourceTree = "<group>"; };
-		C8BE62A32AEFAF4900E71E1C /* ScreenIdentifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenIdentifier.swift; sourceTree = "<group>"; };
-		C8BE62A62AEFB16400E71E1C /* CalculatorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorScreen.swift; sourceTree = "<group>"; };
+		F10000000000000000000001 /* MrTipApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MrTipApp.swift; sourceTree = "<group>"; };
+		F10000000000000000000002 /* MrTipRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MrTipRootView.swift; sourceTree = "<group>"; };
+		F10000000000000000000003 /* TipEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipEntry.swift; sourceTree = "<group>"; };
+		F10000000000000000000004 /* TipMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipMath.swift; sourceTree = "<group>"; };
+		F10000000000000000000005 /* TipStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipStore.swift; sourceTree = "<group>"; };
+		F10000000000000000000006 /* AudioPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerService.swift; sourceTree = "<group>"; };
+		F10000000000000000000007 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		F10000000000000000000008 /* CalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
+		F10000000000000000000009 /* SplitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitView.swift; sourceTree = "<group>"; };
+		F1000000000000000000000A /* SplitItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitItem.swift; sourceTree = "<group>"; };
+		F1000000000000000000000B /* ActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityView.swift; sourceTree = "<group>"; };
+		F1000000000000000000000C /* FavoritePeopleEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritePeopleEditor.swift; sourceTree = "<group>"; };
+		F1000000000000000000000D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F1000000000000000000000E /* CurrencyPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyPicker.swift; sourceTree = "<group>"; };
+		F10000000000000000000020 /* tip_calculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tip_calculatorTests.swift; sourceTree = "<group>"; };
+		F10000000000000000000021 /* tip_calculatorUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tip_calculatorUITests.swift; sourceTree = "<group>"; };
+		F10000000000000000000022 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F10000000000000000000024 /* muted-tap.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "muted-tap.wav"; sourceTree = "<group>"; };
+		F10000000000000000000025 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F10000000000000000000030 /* tip-calculator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "tip-calculator.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10000000000000000000031 /* tip-calculatorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "tip-calculatorTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10000000000000000000032 /* tip-calculatorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "tip-calculatorUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		C88DB4952AEB8B6800998B5B /* Frameworks */ = {
+		A50000000000000000000001 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C88DB4CD2AEB8BE300998B5B /* CombineCocoa in Frameworks */,
-				C88DB4D02AEB8C2A00998B5B /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C88DB4AB2AEB8B6B00998B5B /* Frameworks */ = {
+		A50000000000000000000002 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C88DB4D32AEB8C6900998B5B /* CombineCocoa in Frameworks */,
-				C88DB4D62AEB8C9F00998B5B /* SnapshotTesting in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C88DB4B52AEB8B6B00998B5B /* Frameworks */ = {
+		A50000000000000000000003 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C88DB4D82AEB8D0E00998B5B /* CombineCocoa in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		C87B5A082D82CF0000567BA1 /* Resources */ = {
+		A10000000000000000000001 /* App */ = {
 			isa = PBXGroup;
 			children = (
-				C88DB4A42AEB8B6B00998B5B /* Assets.xcassets */,
-				C87B5A092D82CF3E00567BA1 /* Colors.xcassets */,
+				F10000000000000000000001 /* MrTipApp.swift */,
+				F10000000000000000000002 /* MrTipRootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000002 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000003 /* Models */,
+				A10000000000000000000004 /* Calculations */,
+				A10000000000000000000005 /* Stores */,
+				A10000000000000000000006 /* Services */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000003 /* TipEntry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000004 /* Calculations */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000004 /* TipMath.swift */,
+			);
+			path = Calculations;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000005 /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000005 /* TipStore.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000006 /* AudioPlayerService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000007 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000007 /* Palette.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000008 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000009 /* Calculator */,
+				A1000000000000000000000A /* Split */,
+				A1000000000000000000000B /* Activity */,
+				A1000000000000000000000C /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000009 /* Calculator */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000008 /* CalculatorView.swift */,
+			);
+			path = Calculator;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000A /* Split */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000009 /* SplitView.swift */,
+				F1000000000000000000000A /* SplitItem.swift */,
+			);
+			path = Split;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000B /* Activity */ = {
+			isa = PBXGroup;
+			children = (
+				F1000000000000000000000B /* ActivityView.swift */,
+			);
+			path = Activity;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000C /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				F1000000000000000000000C /* FavoritePeopleEditor.swift */,
+				F1000000000000000000000D /* SettingsView.swift */,
+				F1000000000000000000000E /* CurrencyPicker.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000022 /* Assets.xcassets */,
+				F10000000000000000000024 /* muted-tap.wav */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
 		};
-		C88DB48F2AEB8B6800998B5B = {
+		A1000000000000000000000E /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C88DB49A2AEB8B6900998B5B /* tip-calculator */,
-				C88DB4B12AEB8B6B00998B5B /* tip-calculatorTests */,
-				C88DB4BB2AEB8B6B00998B5B /* tip-calculatorUITests */,
-				C88DB4992AEB8B6900998B5B /* Products */,
-				C88DB4D12AEB8C6900998B5B /* Frameworks */,
-			);
-			sourceTree = "<group>";
-		};
-		C88DB4992AEB8B6900998B5B /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				C88DB4982AEB8B6900998B5B /* tip-calculator.app */,
-				C88DB4AE2AEB8B6B00998B5B /* tip-calculatorTests.xctest */,
-				C88DB4B82AEB8B6B00998B5B /* tip-calculatorUITests.xctest */,
+				F10000000000000000000030 /* tip-calculator.app */,
+				F10000000000000000000031 /* tip-calculatorTests.xctest */,
+				F10000000000000000000032 /* tip-calculatorUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		C88DB49A2AEB8B6900998B5B /* tip-calculator */ = {
-			isa = PBXGroup;
-			children = (
-				C8BE629E2AEF84C400E71E1C /* service */,
-				C8BE629B2AEF848900E71E1C /* resource */,
-				C8BC577D2AEDE73E00301CA5 /* viewModel */,
-				C88DB4F52AECEDBB00998B5B /* model */,
-				C88DB4EC2AEBA6DC00998B5B /* factory */,
-				C88DB4E92AEBA07500998B5B /* extension */,
-				C88DB4E42AEBA04500998B5B /* config */,
-				C88DB4D92AEB917700998B5B /* view */,
-				C87B5A082D82CF0000567BA1 /* Resources */,
-				C88DB49B2AEB8B6900998B5B /* AppDelegate.swift */,
-				C88DB49D2AEB8B6900998B5B /* SceneDelegate.swift */,
-				A10000000000000000000002 /* MrTipApp.swift */,
-				C88DB49F2AEB8B6900998B5B /* CalculatorVC.swift */,
-				C88DB4A62AEB8B6B00998B5B /* LaunchScreen.storyboard */,
-				C88DB4A92AEB8B6B00998B5B /* Info.plist */,
-			);
-			path = "tip-calculator";
-			sourceTree = "<group>";
-		};
-		C88DB4B12AEB8B6B00998B5B /* tip-calculatorTests */ = {
-			isa = PBXGroup;
-			children = (
-				C88DB4B22AEB8B6B00998B5B /* tip_calculatorTests.swift */,
-				C8BE62A12AEF9E5C00E71E1C /* tip_calculatorSnapshotTest.swift */,
-			);
-			path = "tip-calculatorTests";
-			sourceTree = "<group>";
-		};
-		C88DB4BB2AEB8B6B00998B5B /* tip-calculatorUITests */ = {
-			isa = PBXGroup;
-			children = (
-				C88DB4BC2AEB8B6B00998B5B /* tip_calculatorUITests.swift */,
-				C8BE62A62AEFB16400E71E1C /* CalculatorScreen.swift */,
-			);
-			path = "tip-calculatorUITests";
-			sourceTree = "<group>";
-		};
-		C88DB4D12AEB8C6900998B5B /* Frameworks */ = {
+		A1000000000000000000000F /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		C88DB4D92AEB917700998B5B /* view */ = {
+		A10000000000000000000010 = {
 			isa = PBXGroup;
 			children = (
-				C88DB4DA2AEB91A400998B5B /* LogoView.swift */,
-				C88DB4DC2AEB92C500998B5B /* ResultView.swift */,
-				C88DB4DE2AEB92DF00998B5B /* BillInputView.swift */,
-				C88DB4E02AEB92F000998B5B /* TipInputView.swift */,
-				C88DB4E22AEB930100998B5B /* SplitInputView.swift */,
-				C88DB4F12AECCB6200998B5B /* AmountView.swift */,
-				C88DB4F32AECD76E00998B5B /* HeaderView.swift */,
+				A10000000000000000000011 /* tip-calculator */,
+				A10000000000000000000012 /* tip-calculatorTests */,
+				A10000000000000000000013 /* tip-calculatorUITests */,
+				A1000000000000000000000E /* Products */,
+				A1000000000000000000000F /* Frameworks */,
 			);
-			path = view;
 			sourceTree = "<group>";
 		};
-		C88DB4E42AEBA04500998B5B /* config */ = {
+		A10000000000000000000011 /* tip-calculator */ = {
 			isa = PBXGroup;
 			children = (
-				C88DB4E52AEBA05500998B5B /* ThemeColor.swift */,
-				C88DB4E72AEBA06300998B5B /* ThemeFont.swift */,
+				A10000000000000000000001 /* App */,
+				A10000000000000000000002 /* Core */,
+				A10000000000000000000007 /* DesignSystem */,
+				A10000000000000000000008 /* Features */,
+				A1000000000000000000000D /* Resources */,
+				F10000000000000000000025 /* Info.plist */,
 			);
-			path = config;
+			path = "tip-calculator";
 			sourceTree = "<group>";
 		};
-		C88DB4E92AEBA07500998B5B /* extension */ = {
+		A10000000000000000000012 /* tip-calculatorTests */ = {
 			isa = PBXGroup;
 			children = (
-				C88DB4EA2AEBA08900998B5B /* UIColor+Extension.swift */,
-				C88DB4EF2AECC7EB00998B5B /* UIVIew+Extension.swift */,
-				C8BC57822AEDEC1A00301CA5 /* String+Extension.swift */,
-				C8BC57842AEDF50100301CA5 /* UIResponder+Extension.swift */,
-				C873FDC02AEE220500A938E5 /* Int+Extension.swift */,
-				C873FDC22AEE2EAE00A938E5 /* Double+Extension.swift */,
+				F10000000000000000000020 /* tip_calculatorTests.swift */,
 			);
-			path = extension;
+			path = "tip-calculatorTests";
 			sourceTree = "<group>";
 		};
-		C88DB4EC2AEBA6DC00998B5B /* factory */ = {
+		A10000000000000000000013 /* tip-calculatorUITests */ = {
 			isa = PBXGroup;
 			children = (
-				C88DB4ED2AEBA6F300998B5B /* LabelFactory.swift */,
+				F10000000000000000000021 /* tip_calculatorUITests.swift */,
 			);
-			path = factory;
-			sourceTree = "<group>";
-		};
-		C88DB4F52AECEDBB00998B5B /* model */ = {
-			isa = PBXGroup;
-			children = (
-				C88DB4F62AECEDCD00998B5B /* Tip.swift */,
-				C8BC57802AEDE86100301CA5 /* Result.swift */,
-				C8BE62A32AEFAF4900E71E1C /* ScreenIdentifier.swift */,
-			);
-			path = model;
-			sourceTree = "<group>";
-		};
-		C8BC577D2AEDE73E00301CA5 /* viewModel */ = {
-			isa = PBXGroup;
-			children = (
-				C8BC577E2AEDE75600301CA5 /* CalculatorVM.swift */,
-			);
-			path = viewModel;
-			sourceTree = "<group>";
-		};
-		C8BE629B2AEF848900E71E1C /* resource */ = {
-			isa = PBXGroup;
-			children = (
-				C8BE629C2AEF84AD00E71E1C /* click.m4a */,
-			);
-			path = resource;
-			sourceTree = "<group>";
-		};
-		C8BE629E2AEF84C400E71E1C /* service */ = {
-			isa = PBXGroup;
-			children = (
-				C8BE629F2AEF84D700E71E1C /* audioPlayerService.swift */,
-			);
-			path = service;
+			path = "tip-calculatorUITests";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C88DB4972AEB8B6800998B5B /* tip-calculator */ = {
+		A40000000000000000000001 /* tip-calculator */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C88DB4C22AEB8B6B00998B5B /* Build configuration list for PBXNativeTarget "tip-calculator" */;
+			buildConfigurationList = A60000000000000000000001 /* Build configuration list for PBXNativeTarget "tip-calculator" */;
 			buildPhases = (
-				C88DB4942AEB8B6800998B5B /* Sources */,
-				C88DB4952AEB8B6800998B5B /* Frameworks */,
-				C88DB4962AEB8B6800998B5B /* Resources */,
+				A70000000000000000000001 /* Sources */,
+				A50000000000000000000001 /* Frameworks */,
+				A80000000000000000000001 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = "tip-calculator";
-			packageProductDependencies = (
-				C88DB4CC2AEB8BE300998B5B /* CombineCocoa */,
-				C88DB4CF2AEB8C2A00998B5B /* SnapKit */,
-			);
 			productName = "tip-calculator";
-			productReference = C88DB4982AEB8B6900998B5B /* tip-calculator.app */;
+			productReference = F10000000000000000000030 /* tip-calculator.app */;
 			productType = "com.apple.product-type.application";
 		};
-		C88DB4AD2AEB8B6B00998B5B /* tip-calculatorTests */ = {
+		A40000000000000000000002 /* tip-calculatorTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C88DB4C52AEB8B6B00998B5B /* Build configuration list for PBXNativeTarget "tip-calculatorTests" */;
+			buildConfigurationList = A60000000000000000000002 /* Build configuration list for PBXNativeTarget "tip-calculatorTests" */;
 			buildPhases = (
-				C88DB4AA2AEB8B6B00998B5B /* Sources */,
-				C88DB4AB2AEB8B6B00998B5B /* Frameworks */,
-				C88DB4AC2AEB8B6B00998B5B /* Resources */,
+				A70000000000000000000002 /* Sources */,
+				A50000000000000000000002 /* Frameworks */,
+				A80000000000000000000002 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				C88DB4B02AEB8B6B00998B5B /* PBXTargetDependency */,
+				A90000000000000000000001 /* PBXTargetDependency */,
 			);
 			name = "tip-calculatorTests";
-			packageProductDependencies = (
-				C88DB4D22AEB8C6900998B5B /* CombineCocoa */,
-				C88DB4D52AEB8C9F00998B5B /* SnapshotTesting */,
-			);
 			productName = "tip-calculatorTests";
-			productReference = C88DB4AE2AEB8B6B00998B5B /* tip-calculatorTests.xctest */;
+			productReference = F10000000000000000000031 /* tip-calculatorTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		C88DB4B72AEB8B6B00998B5B /* tip-calculatorUITests */ = {
+		A40000000000000000000003 /* tip-calculatorUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C88DB4C82AEB8B6B00998B5B /* Build configuration list for PBXNativeTarget "tip-calculatorUITests" */;
+			buildConfigurationList = A60000000000000000000003 /* Build configuration list for PBXNativeTarget "tip-calculatorUITests" */;
 			buildPhases = (
-				C88DB4B42AEB8B6B00998B5B /* Sources */,
-				C88DB4B52AEB8B6B00998B5B /* Frameworks */,
-				C88DB4B62AEB8B6B00998B5B /* Resources */,
+				A70000000000000000000003 /* Sources */,
+				A50000000000000000000003 /* Frameworks */,
+				A80000000000000000000003 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				C88DB4BA2AEB8B6B00998B5B /* PBXTargetDependency */,
+				A90000000000000000000002 /* PBXTargetDependency */,
 			);
 			name = "tip-calculatorUITests";
-			packageProductDependencies = (
-				C88DB4D72AEB8D0E00998B5B /* CombineCocoa */,
-			);
 			productName = "tip-calculatorUITests";
-			productReference = C88DB4B82AEB8B6B00998B5B /* tip-calculatorUITests.xctest */;
+			productReference = F10000000000000000000032 /* tip-calculatorUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		C88DB4902AEB8B6800998B5B /* Project object */ = {
+		A30000000000000000000001 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1420;
-				LastUpgradeCheck = 1420;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					C88DB4972AEB8B6800998B5B = {
-						CreatedOnToolsVersion = 14.2;
+					A40000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
 					};
-					C88DB4AD2AEB8B6B00998B5B = {
-						CreatedOnToolsVersion = 14.2;
-						TestTargetID = C88DB4972AEB8B6800998B5B;
+					A40000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = A40000000000000000000001;
 					};
-					C88DB4B72AEB8B6B00998B5B = {
-						CreatedOnToolsVersion = 14.2;
-						TestTargetID = C88DB4972AEB8B6800998B5B;
+					A40000000000000000000003 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = A40000000000000000000001;
 					};
 				};
 			};
-			buildConfigurationList = C88DB4932AEB8B6800998B5B /* Build configuration list for PBXProject "tip-calculator" */;
+			buildConfigurationList = A60000000000000000000004 /* Build configuration list for PBXProject "tip-calculator" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -388,43 +353,36 @@
 				en,
 				Base,
 			);
-			mainGroup = C88DB48F2AEB8B6800998B5B;
-			packageReferences = (
-				C88DB4CB2AEB8BE300998B5B /* XCRemoteSwiftPackageReference "CombineCocoa" */,
-				C88DB4CE2AEB8C2A00998B5B /* XCRemoteSwiftPackageReference "SnapKit" */,
-				C88DB4D42AEB8C9F00998B5B /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */,
-			);
-			productRefGroup = C88DB4992AEB8B6900998B5B /* Products */;
+			mainGroup = A10000000000000000000010;
+			productRefGroup = A1000000000000000000000E /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				C88DB4972AEB8B6800998B5B /* tip-calculator */,
-				C88DB4AD2AEB8B6B00998B5B /* tip-calculatorTests */,
-				C88DB4B72AEB8B6B00998B5B /* tip-calculatorUITests */,
+				A40000000000000000000001 /* tip-calculator */,
+				A40000000000000000000002 /* tip-calculatorTests */,
+				A40000000000000000000003 /* tip-calculatorUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		C88DB4962AEB8B6800998B5B /* Resources */ = {
+		A80000000000000000000001 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C8BE629D2AEF84AD00E71E1C /* click.m4a in Resources */,
-				C87B5A0A2D82CF3E00567BA1 /* Colors.xcassets in Resources */,
-				C88DB4A82AEB8B6B00998B5B /* LaunchScreen.storyboard in Resources */,
-				C88DB4A52AEB8B6B00998B5B /* Assets.xcassets in Resources */,
+				B10000000000000000000022 /* Assets.xcassets in Resources */,
+				B10000000000000000000024 /* muted-tap.wav in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C88DB4AC2AEB8B6B00998B5B /* Resources */ = {
+		A80000000000000000000002 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C88DB4B62AEB8B6B00998B5B /* Resources */ = {
+		A80000000000000000000003 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -434,431 +392,249 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		C88DB4942AEB8B6800998B5B /* Sources */ = {
+		A70000000000000000000001 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C8BC57812AEDE86100301CA5 /* Result.swift in Sources */,
-				C8BC577F2AEDE75600301CA5 /* CalculatorVM.swift in Sources */,
-				C8BC57852AEDF50100301CA5 /* UIResponder+Extension.swift in Sources */,
-				C873FDC12AEE220500A938E5 /* Int+Extension.swift in Sources */,
-				C8BE62A42AEFAF4900E71E1C /* ScreenIdentifier.swift in Sources */,
-				C88DB4F22AECCB6200998B5B /* AmountView.swift in Sources */,
-				C8BE62A02AEF84D700E71E1C /* audioPlayerService.swift in Sources */,
-				C8BC57832AEDEC1A00301CA5 /* String+Extension.swift in Sources */,
-				C88DB4F72AECEDCD00998B5B /* Tip.swift in Sources */,
-				C88DB4A02AEB8B6900998B5B /* CalculatorVC.swift in Sources */,
-				C88DB4DB2AEB91A400998B5B /* LogoView.swift in Sources */,
-				C88DB4E62AEBA05500998B5B /* ThemeColor.swift in Sources */,
-				C88DB4EB2AEBA08900998B5B /* UIColor+Extension.swift in Sources */,
-				C88DB4DF2AEB92DF00998B5B /* BillInputView.swift in Sources */,
-				C88DB4DD2AEB92C500998B5B /* ResultView.swift in Sources */,
-				C88DB49C2AEB8B6900998B5B /* AppDelegate.swift in Sources */,
-				C88DB4E82AEBA06300998B5B /* ThemeFont.swift in Sources */,
-				C88DB49E2AEB8B6900998B5B /* SceneDelegate.swift in Sources */,
-				A10000000000000000000001 /* MrTipApp.swift in Sources */,
-				C873FDC32AEE2EAE00A938E5 /* Double+Extension.swift in Sources */,
-				C88DB4F42AECD76E00998B5B /* HeaderView.swift in Sources */,
-				C88DB4EE2AEBA6F300998B5B /* LabelFactory.swift in Sources */,
-				C88DB4E32AEB930100998B5B /* SplitInputView.swift in Sources */,
-				C88DB4E12AEB92F000998B5B /* TipInputView.swift in Sources */,
-				C88DB4F02AECC7EB00998B5B /* UIVIew+Extension.swift in Sources */,
+				B10000000000000000000001 /* MrTipApp.swift in Sources */,
+				B10000000000000000000002 /* MrTipRootView.swift in Sources */,
+				B10000000000000000000003 /* TipEntry.swift in Sources */,
+				B10000000000000000000004 /* TipMath.swift in Sources */,
+				B10000000000000000000005 /* TipStore.swift in Sources */,
+				B10000000000000000000006 /* AudioPlayerService.swift in Sources */,
+				B10000000000000000000007 /* Palette.swift in Sources */,
+				B10000000000000000000008 /* CalculatorView.swift in Sources */,
+				B10000000000000000000009 /* SplitView.swift in Sources */,
+				B1000000000000000000000A /* SplitItem.swift in Sources */,
+				B1000000000000000000000B /* ActivityView.swift in Sources */,
+				B1000000000000000000000C /* FavoritePeopleEditor.swift in Sources */,
+				B1000000000000000000000D /* SettingsView.swift in Sources */,
+				B1000000000000000000000E /* CurrencyPicker.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C88DB4AA2AEB8B6B00998B5B /* Sources */ = {
+		A70000000000000000000002 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C8BE62A22AEF9E5C00E71E1C /* tip_calculatorSnapshotTest.swift in Sources */,
-				C88DB4B32AEB8B6B00998B5B /* tip_calculatorTests.swift in Sources */,
+				B10000000000000000000020 /* tip_calculatorTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C88DB4B42AEB8B6B00998B5B /* Sources */ = {
+		A70000000000000000000003 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C8BE62A52AEFAF4900E71E1C /* ScreenIdentifier.swift in Sources */,
-				C88DB4BD2AEB8B6B00998B5B /* tip_calculatorUITests.swift in Sources */,
-				C8BE62A72AEFB16400E71E1C /* CalculatorScreen.swift in Sources */,
+				B10000000000000000000021 /* tip_calculatorUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		C88DB4B02AEB8B6B00998B5B /* PBXTargetDependency */ = {
+		A90000000000000000000001 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = C88DB4972AEB8B6800998B5B /* tip-calculator */;
-			targetProxy = C88DB4AF2AEB8B6B00998B5B /* PBXContainerItemProxy */;
+			target = A40000000000000000000001 /* tip-calculator */;
+			targetProxy = A20000000000000000000001 /* PBXContainerItemProxy */;
 		};
-		C88DB4BA2AEB8B6B00998B5B /* PBXTargetDependency */ = {
+		A90000000000000000000002 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = C88DB4972AEB8B6800998B5B /* tip-calculator */;
-			targetProxy = C88DB4B92AEB8B6B00998B5B /* PBXContainerItemProxy */;
+			target = A40000000000000000000001 /* tip-calculator */;
+			targetProxy = A20000000000000000000002 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
-/* Begin PBXVariantGroup section */
-		C88DB4A62AEB8B6B00998B5B /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				C88DB4A72AEB8B6B00998B5B /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
-
 /* Begin XCBuildConfiguration section */
-		C88DB4C02AEB8B6B00998B5B /* Debug */ = {
+		A11000000000000000000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F3V2MRKLPH;
 				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "tip-calculator/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Mr Tip";
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDarkContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.csprasad.mrtip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		C88DB4C12AEB8B6B00998B5B /* Release */ = {
+		A11000000000000000000002 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F3V2MRKLPH;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "tip-calculator/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Mr Tip";
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDarkContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.csprasad.mrtip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		C88DB4C32AEB8B6B00998B5B /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "tip-calculator/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Mr Tip";
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDarkContent;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.tip-calculator";
-				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
-			name = Debug;
+			name = Release;
 		};
-		C88DB4C42AEB8B6B00998B5B /* Release */ = {
+		A11000000000000000000003 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "tip-calculator/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Mr Tip";
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDarkContent;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.tip-calculator";
+				PRODUCT_BUNDLE_IDENTIFIER = com.csprasad.mrtip.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		C88DB4C62AEB8B6B00998B5B /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.Learning.tip-calculatorTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/tip-calculator.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/tip-calculator";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/tip-calculator.app/tip-calculator";
 			};
 			name = Debug;
 		};
-		C88DB4C72AEB8B6B00998B5B /* Release */ = {
+		A11000000000000000000004 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.Learning.tip-calculatorTests";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.csprasad.mrtip.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/tip-calculator.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/tip-calculator";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/tip-calculator.app/tip-calculator";
 			};
 			name = Release;
 		};
-		C88DB4C92AEB8B6B00998B5B /* Debug */ = {
+		A11000000000000000000005 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.Learning.tip-calculatorUITests";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.csprasad.mrtip.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = "tip-calculator";
 			};
 			name = Debug;
 		};
-		C88DB4CA2AEB8B6B00998B5B /* Release */ = {
+		A11000000000000000000006 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.Learning.tip-calculatorUITests";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.csprasad.mrtip.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = "tip-calculator";
+			};
+			name = Release;
+		};
+		A11000000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A11000000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		C88DB4932AEB8B6800998B5B /* Build configuration list for PBXProject "tip-calculator" */ = {
+		A60000000000000000000001 /* Build configuration list for PBXNativeTarget "tip-calculator" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				C88DB4C02AEB8B6B00998B5B /* Debug */,
-				C88DB4C12AEB8B6B00998B5B /* Release */,
+				A11000000000000000000001 /* Debug */,
+				A11000000000000000000002 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C88DB4C22AEB8B6B00998B5B /* Build configuration list for PBXNativeTarget "tip-calculator" */ = {
+		A60000000000000000000002 /* Build configuration list for PBXNativeTarget "tip-calculatorTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				C88DB4C32AEB8B6B00998B5B /* Debug */,
-				C88DB4C42AEB8B6B00998B5B /* Release */,
+				A11000000000000000000003 /* Debug */,
+				A11000000000000000000004 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C88DB4C52AEB8B6B00998B5B /* Build configuration list for PBXNativeTarget "tip-calculatorTests" */ = {
+		A60000000000000000000003 /* Build configuration list for PBXNativeTarget "tip-calculatorUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				C88DB4C62AEB8B6B00998B5B /* Debug */,
-				C88DB4C72AEB8B6B00998B5B /* Release */,
+				A11000000000000000000005 /* Debug */,
+				A11000000000000000000006 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C88DB4C82AEB8B6B00998B5B /* Build configuration list for PBXNativeTarget "tip-calculatorUITests" */ = {
+		A60000000000000000000004 /* Build configuration list for PBXProject "tip-calculator" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				C88DB4C92AEB8B6B00998B5B /* Debug */,
-				C88DB4CA2AEB8B6B00998B5B /* Release */,
+				A11000000000000000000007 /* Debug */,
+				A11000000000000000000008 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		C88DB4CB2AEB8BE300998B5B /* XCRemoteSwiftPackageReference "CombineCocoa" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/CombineCommunity/CombineCocoa";
-			requirement = {
-				kind = upToNextMinorVersion;
-				minimumVersion = 0.4.1;
-			};
-		};
-		C88DB4CE2AEB8C2A00998B5B /* XCRemoteSwiftPackageReference "SnapKit" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/SnapKit/SnapKit";
-			requirement = {
-				kind = upToNextMinorVersion;
-				minimumVersion = 5.6.0;
-			};
-		};
-		C88DB4D42AEB8C9F00998B5B /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/pointfreeco/swift-snapshot-testing";
-			requirement = {
-				kind = upToNextMinorVersion;
-				minimumVersion = 1.9.0;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		C88DB4CC2AEB8BE300998B5B /* CombineCocoa */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = C88DB4CB2AEB8BE300998B5B /* XCRemoteSwiftPackageReference "CombineCocoa" */;
-			productName = CombineCocoa;
-		};
-		C88DB4CF2AEB8C2A00998B5B /* SnapKit */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = C88DB4CE2AEB8C2A00998B5B /* XCRemoteSwiftPackageReference "SnapKit" */;
-			productName = SnapKit;
-		};
-		C88DB4D22AEB8C6900998B5B /* CombineCocoa */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = C88DB4CB2AEB8BE300998B5B /* XCRemoteSwiftPackageReference "CombineCocoa" */;
-			productName = CombineCocoa;
-		};
-		C88DB4D52AEB8C9F00998B5B /* SnapshotTesting */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = C88DB4D42AEB8C9F00998B5B /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */;
-			productName = SnapshotTesting;
-		};
-		C88DB4D72AEB8D0E00998B5B /* CombineCocoa */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = C88DB4CB2AEB8BE300998B5B /* XCRemoteSwiftPackageReference "CombineCocoa" */;
-			productName = CombineCocoa;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = C88DB4902AEB8B6800998B5B /* Project object */;
+	rootObject = A30000000000000000000001 /* Project object */;
 }

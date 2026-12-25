@@ -52,8 +52,8 @@ final class SplitMathTests: XCTestCase {
         price: Decimal = 40,
         quantity: Int = 2,
         people: Set<String> = ["Carlox", "Narko"]
-    ) -> PremiumItem {
-        PremiumItem(name: name, unitPrice: price, quantity: quantity, people: people)
+    ) -> SplitItem {
+        SplitItem(name: name, unitPrice: price, quantity: quantity, people: people)
     }
 
     func testFixedTipIsDistributedWhenDiscountConsumesEntireSubtotal() {
@@ -92,8 +92,8 @@ final class SplitMathTests: XCTestCase {
     func testFixedTipIsAllocatedByOriginalItemShareAfterDiscount() {
         let result = SplitMath.calculate(
             items: [
-                PremiumItem(name: "A", unitPrice: 100, quantity: 1, people: ["Carlox"]),
-                PremiumItem(name: "B", unitPrice: 100, quantity: 1, people: ["Narko"])
+                SplitItem(name: "A", unitPrice: 100, quantity: 1, people: ["Carlox"]),
+                SplitItem(name: "B", unitPrice: 100, quantity: 1, people: ["Narko"])
             ],
             people: ["Carlox", "Narko"],
             discount: 100, taxPercent: 0, tipPercent: 18,
@@ -107,7 +107,7 @@ final class SplitMathTests: XCTestCase {
 
     func testUnassignedItemDoesNotDisappearFromPersonTotals() {
         let result = SplitMath.calculate(
-            items: [PremiumItem(name: "Shared", unitPrice: 60, quantity: 1, people: [])],
+            items: [SplitItem(name: "Shared", unitPrice: 60, quantity: 1, people: [])],
             people: ["A", "B"],
             discount: 0, taxPercent: 0, tipPercent: 0,
             fixedTip: 0, usesFixedTip: false
@@ -120,7 +120,7 @@ final class SplitMathTests: XCTestCase {
 
     func testRoundingRemainderIsReconciledToGrandTotal() {
         let result = SplitMath.calculate(
-            items: [PremiumItem(name: "Shared", unitPrice: 10, quantity: 1, people: ["A", "B", "C"])],
+            items: [SplitItem(name: "Shared", unitPrice: 10, quantity: 1, people: ["A", "B", "C"])],
             people: ["A", "B", "C"],
             discount: 0, taxPercent: 0, tipPercent: 0,
             fixedTip: 0, usesFixedTip: false

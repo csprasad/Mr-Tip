@@ -2,8 +2,11 @@ import SwiftUI
 
 // MARK: - Activity and preferences
 
-struct PremiumHistoryView: View {
+struct ActivityView: View {
     @ObservedObject var store: TipStore
+    @State private var billPendingDeletion: TipEntry?
+    @State private var isDeleteConfirmationPresented = false
+
     var body: some View {
         NavigationStack {
             ZStack {
@@ -40,12 +43,23 @@ struct PremiumHistoryView: View {
                                         Eyebrow(text: "People · settlement")
                                         ForEach(shares) { person in detailLine(person.name, money(person.amount, entry.currency)) }
                                     }
-                                    ShareLink(item: activityShareText(for: entry)) {
-                                        Label("Share this bill", systemImage: "square.and.arrow.up")
-                                            .font(.system(size: 11, weight: .semibold, design: .rounded))
-                                            .foregroundStyle(Palette.accent)
-                                            .padding(.top, 8)
+                                    HStack(spacing: 22) {
+                                        ShareLink(item: activityShareText(for: entry)) {
+                                            Label("Share this bill", systemImage: "square.and.arrow.up")
+                                                .font(.system(size: 11, weight: .semibold, design: .rounded))
+                                                .foregroundStyle(Palette.accent)
+                                        }
+
+                                        Button(role: .destructive) {
+                                            billPendingDeletion = entry
+                                            isDeleteConfirmationPresented = true
+                                        } label: {
+                                            Label("Delete bill", systemImage: "trash")
+                                                .font(.system(size: 11, weight: .semibold, design: .rounded))
+                                                .foregroundStyle(.red)
+                                        }
                                     }
+                                    .padding(.top, 8)
                                 }.padding(.top, 8)
                             } label: {
                             VStack(alignment: .leading, spacing: 7) {
@@ -64,8 +78,18 @@ struct PremiumHistoryView: View {
                             }
                             }
                             .padding(.vertical, 7)
-                            .listRowBackground(Palette.card)
-                            .swipeActions { Button(role: .destructive) { store.delete(entry) } label: { Label("Delete", systemImage: "trash") } }
+                            .listRowBackground(
+                                RoundedRectangle(cornerRadius: 14)
+                                    .fill(Palette.card)
+                            )
+                            .swipeActions {
+                                Button(role: .destructive) {
+                                    billPendingDeletion = entry
+                                    isDeleteConfirmationPresented = true
+                                } label: {
+                                    Label("Delete", systemImage: "trash")
+                                }
+                            }
                             }
                         } header: {
                             Eyebrow(text: "Past bills")
@@ -73,17 +97,29 @@ struct PremiumHistoryView: View {
                         }
                     }
                     .listStyle(.plain)
+                    .contentMargins(.horizontal, 16, for: .scrollContent)
                     .scrollContentBackground(.hidden)
                     .scrollDismissesKeyboard(.interactively)
                 }
             }
             .toolbar(.hidden, for: .navigationBar)
+            .alert("Delete this bill?", isPresented: $isDeleteConfirmationPresented, presenting: billPendingDeletion) { entry in
+                Button("Delete permanently", role: .destructive) {
+                    store.delete(entry)
+                    billPendingDeletion = nil
+                }
+                Button("Cancel", role: .cancel) {
+                    billPendingDeletion = nil
+                }
+            } message: { _ in
+                Text("This bill will be permanently deleted from this device. It cannot be restored.")
+            }
         }
     }
 
     private func activityShareText(for entry: TipEntry) -> String {
         var lines = [
-            "MR. TIP — BILL SUMMARY",
+            "MR. TIP - BILL SUMMARY",
             "",
             entry.kind ?? "Quick bill",
             "Subtotal: \(money(entry.subtotal, entry.currency))",
@@ -97,7 +133,7 @@ struct PremiumHistoryView: View {
         if let items = entry.items, !items.isEmpty {
             lines.append("")
             lines.append("Items:")
-            lines += items.map { "• \($0.name) — \($0.quantity) × \(money($0.unitPrice, entry.currency)) = \(money($0.unitPrice * Decimal($0.quantity), entry.currency))" }
+            lines += items.map { "• \($0.name) - \($0.quantity) × \(money($0.unitPrice, entry.currency)) = \(money($0.unitPrice * Decimal($0.quantity), entry.currency))" }
         }
         if let shares = entry.splitDetails, !shares.isEmpty {
             lines.append("")

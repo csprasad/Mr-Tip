@@ -1,6 +1,6 @@
 import SwiftUI
 
-struct PremiumSettingsView: View {
+struct SettingsView: View {
     @ObservedObject var store: TipStore
     @State private var isEditingName = false
     @FocusState private var isInputFocused: Bool

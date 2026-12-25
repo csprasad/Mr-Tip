@@ -1,6 +1,6 @@
 import SwiftUI
 
-struct PremiumCalculatorView: View {
+struct CalculatorView: View {
     @ObservedObject var store: TipStore
     @State private var bill = ""
     @State private var tip = 18
@@ -92,7 +92,7 @@ struct PremiumCalculatorView: View {
                 .background(Palette.card, in: Capsule())
                 .overlay(Capsule().stroke(Palette.line, lineWidth: 0.8))
             }
-            .buttonStyle(PremiumButtonStyle())
+            .buttonStyle(PressButtonStyle())
             .accessibilityLabel("Choose currency")
         }
     }
@@ -110,7 +110,7 @@ struct PremiumCalculatorView: View {
                         .font(.system(size: 11, weight: .semibold, design: .rounded))
                         .foregroundStyle(Palette.accent)
                 }
-                .buttonStyle(PremiumButtonStyle())
+                .buttonStyle(PressButtonStyle())
                 .disabled(bill.isEmpty && tax.isEmpty && discount.isEmpty && fixedTip.isEmpty)
                 .opacity(bill.isEmpty && tax.isEmpty && discount.isEmpty && fixedTip.isEmpty ? 0.4 : 1)
             }
@@ -142,7 +142,7 @@ struct PremiumCalculatorView: View {
                     .font(.system(size: 11, weight: .semibold))
                     .foregroundStyle(Palette.accent)
                 }
-                .buttonStyle(PremiumButtonStyle())
+                .buttonStyle(PressButtonStyle())
             }
             .font(.system(size: 9, weight: .bold, design: .rounded))
             .tracking(1.15)
@@ -219,7 +219,7 @@ struct PremiumCalculatorView: View {
                         .background(tip == value ? Palette.deep : Palette.card, in: RoundedRectangle(cornerRadius: 13, style: .continuous))
                         .overlay(RoundedRectangle(cornerRadius: 13).stroke(tip == value ? Palette.deep : Palette.line.opacity(0.8), lineWidth: 0.8))
                     }
-                    .buttonStyle(PremiumButtonStyle())
+                    .buttonStyle(PressButtonStyle())
                     .accessibilityAddTraits(tip == value ? .isSelected : [])
                 }
             }
@@ -277,7 +277,7 @@ struct PremiumCalculatorView: View {
                 .background(Palette.card, in: Circle())
                 .overlay(Circle().stroke(Palette.line, lineWidth: 0.8))
         }
-        .buttonStyle(PremiumButtonStyle())
+        .buttonStyle(PressButtonStyle())
     }
 
     private var totalPanel: some View {
@@ -361,7 +361,7 @@ struct PremiumCalculatorView: View {
             }
             .accessibilityLabel("Clear bill")
         }
-        .buttonStyle(PremiumButtonStyle())
+        .buttonStyle(PressButtonStyle())
     }
 
     private func resetCalculator() {

@@ -1,6 +1,6 @@
 import Foundation
 
-struct PremiumItem: Identifiable {
+struct SplitItem: Identifiable {
     let id = UUID()
     var name: String
     var unitPrice: Decimal
